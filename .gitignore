@@ -22,3 +22,20 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Firebase and service account credentials
+*serviceAccount*.json
+firebase-adminsdk*.json
+
+# Test coverage
+coverage/
+
+# Build output
+build/
+
