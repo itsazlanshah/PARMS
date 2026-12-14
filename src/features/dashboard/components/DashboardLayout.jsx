@@ -4,6 +4,7 @@ import { useAuth } from '../../../hooks/useAuth.js'
 import Sidebar from './Sidebar.jsx'
 import Topbar from './Topbar.jsx'
 import '../styles/dashboard.css'
+import '../../../styles/interface-polish.css'
 
 function DashboardLayout({
   children,

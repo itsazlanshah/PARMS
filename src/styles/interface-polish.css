@@ -1,0 +1,157 @@
+.dashboard-shell .navigation-item {
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.dashboard-shell .navigation-item.is-active {
+  box-shadow: inset 3px 0 var(--dash-secondary);
+}
+
+.dashboard-shell .dashboard-workspace .content-card,
+.dashboard-shell .dashboard-workspace .stat-card,
+.dashboard-shell .dashboard-workspace .user-summary-card {
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgb(26 28 30 / 6%);
+}
+
+.dashboard-shell .dashboard-workspace input:not([type='search']):not([type='checkbox']):not([type='radio']),
+.dashboard-shell .dashboard-workspace select,
+.dashboard-shell .dashboard-workspace textarea {
+  border-radius: 6px;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.dashboard-shell .dashboard-workspace input:not([type='search']):not([type='checkbox']):not([type='radio']):hover:not(:disabled),
+.dashboard-shell .dashboard-workspace select:hover:not(:disabled),
+.dashboard-shell .dashboard-workspace textarea:hover:not(:disabled) {
+  border-color: #b8c2d3;
+}
+
+.dashboard-shell .dashboard-workspace input:not([type='search']):not([type='checkbox']):not([type='radio']):focus-visible,
+.dashboard-shell .dashboard-workspace select:focus-visible,
+.dashboard-shell .dashboard-workspace textarea:focus-visible {
+  outline: 2px solid var(--dash-secondary);
+  outline-offset: 1px;
+  box-shadow: 0 0 0 3px rgb(0 81 213 / 9%);
+}
+
+.dashboard-shell .dashboard-workspace .primary-button,
+.dashboard-shell .dashboard-workspace .secondary-button,
+.dashboard-shell .dashboard-workspace .danger-button,
+.dashboard-shell .dashboard-workspace .student-action-button,
+.dashboard-shell .dashboard-workspace .supervisor-action-button,
+.dashboard-shell .dashboard-workspace .review-action-button,
+.dashboard-shell .dashboard-workspace .outcome-action-button,
+.dashboard-shell .dashboard-workspace .user-action-button {
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.dashboard-shell .dashboard-workspace .primary-button:hover:not(:disabled) {
+  background: var(--dash-primary-container);
+}
+
+.dashboard-shell .dashboard-workspace .secondary-button:hover:not(:disabled) {
+  border-color: #c8cfdb;
+}
+
+.dashboard-shell .dashboard-workspace table th {
+  padding: 11px 14px;
+  letter-spacing: 0.015em;
+}
+
+.dashboard-shell .dashboard-workspace table td {
+  padding: 12px 14px;
+}
+
+.dashboard-shell .dashboard-workspace table tbody tr {
+  transition: background-color 120ms ease;
+}
+
+.dashboard-shell .dashboard-workspace table tbody tr:hover {
+  background: #f7f8fb;
+}
+
+.dashboard-shell .dashboard-workspace .review-status,
+.dashboard-shell .dashboard-workspace .review-schedule-status,
+.dashboard-shell .dashboard-workspace .assigned-review-status,
+.dashboard-shell .dashboard-workspace .student-status,
+.dashboard-shell .dashboard-workspace .supervisor-status,
+.dashboard-shell .dashboard-workspace .feedback-status,
+.dashboard-shell .dashboard-workspace .outcome-feedback-status,
+.dashboard-shell .dashboard-workspace .user-role-badge,
+.dashboard-shell .dashboard-workspace .user-status-badge {
+  min-height: 23px;
+  border-radius: 999px;
+  line-height: 1.2;
+}
+
+.dashboard-shell .dashboard-workspace
+  :is(.students-page-heading, .supervisors-page-heading, .reviews-page-heading,
+    .assigned-reviews-page-heading, .feedback-page-heading, .outcomes-page-heading,
+    .reports-page-heading, .users-page-heading, .settings-page-heading) h2 {
+  line-height: 1.25;
+}
+
+.dashboard-shell .dashboard-workspace
+  :is(.student-empty-state, .supervisor-empty-state, .review-empty-state,
+    .assigned-review-empty-state, .feedback-empty-state, .outcome-empty-state,
+    .report-empty-state, .user-empty-state) {
+  border-radius: 8px;
+  background: #fcfcfd;
+}
+
+.dashboard-shell .dashboard-workspace
+  :is(.users-page-message, .student-page-message, .supervisor-page-message,
+    .review-page-message, .outcome-page-message, .settings-message) {
+  padding: 10px 12px;
+  border: 1px solid #ccebd7;
+  border-radius: 6px;
+  background: #f0faf3;
+  color: #14532d;
+}
+
+.dashboard-shell .dashboard-workspace
+  :is(.users-page-error, .student-page-error, .supervisor-page-error,
+    .review-page-error, .assigned-review-page-error, .feedback-page-error,
+    .outcome-page-error, .reports-page-error, .settings-error) {
+  padding: 10px 12px;
+  border: 1px solid #f1cfcc;
+  border-radius: 6px;
+  background: #fff5f4;
+  color: #8d1b16;
+}
+
+.dashboard-shell
+  :is(.student-dialog-backdrop, .supervisor-dialog-backdrop, .review-dialog-backdrop,
+    .outcome-confirmation-backdrop, .user-dialog-backdrop, .settings-dialog-backdrop) {
+  background: rgb(0 21 47 / 44%);
+}
+
+.dashboard-shell
+  :is(.student-delete-dialog, .supervisor-delete-dialog, .review-delete-dialog,
+    .outcome-confirmation-dialog, .user-confirm-dialog, .settings-confirm-dialog) {
+  border-radius: 8px;
+  box-shadow: 0 16px 40px rgb(0 21 47 / 18%);
+}
+
+@media (max-width: 560px) {
+  .dashboard-shell .dashboard-workspace
+    :is(.students-page-heading, .supervisors-page-heading, .reviews-page-heading,
+      .assigned-reviews-page-heading, .feedback-page-heading, .outcomes-page-heading,
+      .reports-page-heading, .users-page-heading, .settings-page-heading) h2 {
+    font-size: 21px;
+  }
+
+  .dashboard-shell .dashboard-workspace table th,
+  .dashboard-shell .dashboard-workspace table td {
+    padding-right: 11px;
+    padding-left: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dashboard-shell *,
+  .dashboard-shell *::before,
+  .dashboard-shell *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
