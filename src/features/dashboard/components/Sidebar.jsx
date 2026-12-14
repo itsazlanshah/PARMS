@@ -51,7 +51,7 @@ function Sidebar({ isOpen, onClose, userRole }) {
               </span>
               <span className="brand-copy">
                 <span className="brand-name">PARMS</span>
-                <span className="brand-subtitle">BU Quality Directorate</span>
+                <span className="brand-subtitle">Academic Progress. Structured Reviews.</span>
               </span>
             </Link>
             <button
@@ -92,10 +92,6 @@ function Sidebar({ isOpen, onClose, userRole }) {
           </nav>
         </div>
 
-        <footer className="sidebar-footer">
-          <p className="institution-name">Bahria University</p>
-          <p className="institution-caption">Quality Directorate Portal</p>
-        </footer>
       </aside>
     </>
   )

@@ -218,7 +218,9 @@ describe('demo authentication', () => {
 
     renderApp()
 
-    expect(screen.getByText('View demonstration accounts')).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Sign in to PARMS' })).toBeInTheDocument()
+    expect(screen.getByText('Academic Progress. Structured Reviews.')).toBeInTheDocument()
+    expect(screen.queryByText('admin@parms.demo')).not.toBeInTheDocument()
     expect(localStorage.getItem(STORAGE_KEYS.USERS)).toBe(corruptedUsers)
   })
 })

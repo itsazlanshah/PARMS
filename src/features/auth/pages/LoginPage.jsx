@@ -2,7 +2,6 @@ import { useState } from 'react'
 import { Eye, EyeOff, LogIn, ShieldCheck } from 'lucide-react'
 import { useNavigate } from 'react-router'
 import { useAuth } from '../../../hooks/useAuth.js'
-import { DEMO_DATA } from '../../../data/demoData.js'
 import '../styles/login.css'
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
@@ -52,14 +51,13 @@ function LoginPage() {
           </span>
           <span>
             <span className="login-brand-name">PARMS</span>
-            <span className="login-brand-subtitle">BU Quality Directorate</span>
+            <span className="login-brand-subtitle">Academic Progress. Structured Reviews.</span>
           </span>
         </div>
 
         <div className="login-intro">
           <p className="login-eyebrow">Postgraduate Academic Review Management System</p>
           <h1 id="login-heading">Sign in to PARMS</h1>
-          <p>Use one of the demonstration accounts to explore the role-based prototype.</p>
         </div>
 
         <form className="login-form" noValidate onSubmit={handleSubmit}>
@@ -108,25 +106,7 @@ function LoginPage() {
             Sign in
           </button>
         </form>
-
-        <details className="demo-accounts">
-          <summary>View demonstration accounts</summary>
-          <p className="demo-account-notice">
-            These public credentials are for this frontend demonstration only. They are not real
-            university accounts and must not be used for sensitive information.
-          </p>
-          <ul>
-            {DEMO_DATA.users.map((demoUser) => (
-              <li key={demoUser.id}>
-                <strong>{demoUser.role}</strong>
-                <span>Email: {demoUser.email}</span>
-                <span>Password: {demoUser.password}</span>
-              </li>
-            ))}
-          </ul>
-        </details>
       </section>
-      <p className="login-footer">Bahria University · Quality Directorate Portal</p>
     </main>
   )
 }

@@ -121,7 +121,7 @@
   color: var(--dash-text-muted);
   font-size: 12px;
   line-height: 1.35;
-  white-space: nowrap;
+  white-space: normal;
 }
 
 .icon-button {
@@ -212,28 +212,6 @@
   color: white;
   font-size: 11px;
   font-weight: 600;
-}
-
-.sidebar-footer {
-  padding: 14px 16px;
-  border-top: 1px solid var(--dash-outline);
-  background: var(--dash-surface-low);
-}
-
-.institution-name,
-.institution-caption {
-  margin: 0;
-}
-
-.institution-name {
-  font-size: 12px;
-  font-weight: 600;
-}
-
-.institution-caption {
-  margin-top: 2px;
-  color: var(--dash-text-muted);
-  font-size: 12px;
 }
 
 .dashboard-main {

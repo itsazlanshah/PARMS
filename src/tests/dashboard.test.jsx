@@ -65,6 +65,7 @@ describe('Dashboard route', () => {
   it('renders data-driven dashboard metrics and actual upcoming review records', () => {
     renderDashboard()
 
+    expect(screen.getByText('Academic Progress. Structured Reviews.')).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: 'Welcome back, Admin' })).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: 'Review Overview' })).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: 'Upcoming Reviews' })).toBeInTheDocument()
